@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" role="img" aria-label="Gruvbox angled top banner" preserveAspectRatio="none">
+  <rect width="1200" height="180" fill="#1d2021"/>
+  <polygon points="-120,0 140,0 300,180 40,180" fill="#3c3836"/>
+  <polygon points="80,0 340,0 500,180 240,180" fill="#504945"/>
+  <polygon points="280,0 540,0 700,180 440,180" fill="#665c54"/>
+  <polygon points="480,0 740,0 900,180 640,180" fill="#458588"/>
+  <polygon points="680,0 940,0 1100,180 840,180" fill="#d79921"/>
+  <polygon points="880,0 1140,0 1300,180 1040,180" fill="#cc241d"/>
+  <polygon points="1080,0 1340,0 1500,180 1240,180" fill="#8ec07c"/>
+</svg>
