@@ -1,10 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" role="img" aria-label="Gruvbox angled top banner" preserveAspectRatio="none">
-  <rect width="1200" height="180" fill="#1d2021"/>
-  <polygon points="-120,0 140,0 300,180 40,180" fill="#3c3836"/>
-  <polygon points="80,0 340,0 500,180 240,180" fill="#504945"/>
-  <polygon points="280,0 540,0 700,180 440,180" fill="#665c54"/>
-  <polygon points="480,0 740,0 900,180 640,180" fill="#458588"/>
-  <polygon points="680,0 940,0 1100,180 840,180" fill="#d79921"/>
-  <polygon points="880,0 1140,0 1300,180 1040,180" fill="#cc241d"/>
-  <polygon points="1080,0 1340,0 1500,180 1240,180" fill="#8ec07c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" role="img" aria-label="Gruvbox angled top banner" preserveAspectRatio="none" shape-rendering="geometricPrecision">
+  <defs>
+    <clipPath id="topClip">
+      <rect x="0" y="0" width="1200" height="180" rx="6" ry="6"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#topClip)">
+    <rect width="1200" height="180" fill="#1d2021"/>
+    <polygon points="-180,0 120,0 300,180 0,180" fill="#3c3836"/>
+    <polygon points="40,0 340,0 520,180 220,180" fill="#504945"/>
+    <polygon points="260,0 560,0 740,180 440,180" fill="#665c54"/>
+    <polygon points="480,0 780,0 960,180 660,180" fill="#458588"/>
+    <polygon points="700,0 1000,0 1180,180 880,180" fill="#d79921"/>
+    <polygon points="920,0 1220,0 1400,180 1100,180" fill="#cc241d"/>
+    <polygon points="1140,0 1440,0 1620,180 1320,180" fill="#8ec07c"/>
+  </g>
 </svg>

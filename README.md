@@ -11,7 +11,7 @@ In my spare time, I design and create all sorts of DIY projects 😄 from digita
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ansible,bash,react,terraform,azure,go,js,nodejs,kotlin&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=androidstudio,ansible,arduino,azure,bash,bitbucket,bootstrap,css,docker,dotnet,git,go,html,idea,java,js,kotlin,kubernetes,latex,linux,materialui,md,mint,nginx,nodejs,npm,obsidian,postman,powershell,py,raspberrypi,react,regex,rider,terraform,ts,ubuntu,visualstudio,vite,vscode&theme=dark" />
   </a>
 </p>
 
